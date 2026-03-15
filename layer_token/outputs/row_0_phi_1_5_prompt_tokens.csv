@@ -1,0 +1,96 @@
+position,token_id,token,decoded
+0,19626,Consider,Consider
+1,428,<sp>this, this
+2,1351,<sp>list, list
+3,286,<sp>of, of
+4,10825,<sp>emotions, emotions
+5,25,:,:
+6,8993,<sp>anger, anger
+7,11,",",","
+8,43515,<sp>boredom, boredom
+9,11,",",","
+10,16234,<sp>disgust, disgust
+11,11,",",","
+12,3252,<sp>fear, fear
+13,11,",",","
+14,14934,<sp>guilt, guilt
+15,11,",",","
+16,8716,<sp>joy, joy
+17,11,",",","
+18,11293,<sp>pride, pride
+19,11,",",","
+20,8259,<sp>relief, relief
+21,11,",",","
+22,25303,<sp>sadness, sadness
+23,11,",",","
+24,10195,<sp>shame, shame
+25,11,",",","
+26,5975,<sp>surprise, surprise
+27,11,",",","
+28,3774,<sp>trust, trust
+29,11,",",","
+30,8500,<sp>neutral, neutral
+31,13,.,.
+32,1867,<sp>What, What
+33,389,<sp>are, are
+34,262,<sp>the, the
+35,41240,<sp>inferred, inferred
+36,10825,<sp>emotions, emotions
+37,287,<sp>in, in
+38,262,<sp>the, the
+39,1708,<sp>following, following
+40,26307,<sp>contexts, contexts
+41,30,?,?
+42,30532,<sp>Context, Context
+43,25,:,:
+44,661,<sp>people, people
+45,651,<sp>get, get
+46,739,<sp>under, under
+47,616,<sp>my, my
+48,4168,<sp>skin, skin
+49,13,.,.
+50,4525,<sp>Like, Like
+51,329,<sp>for, for
+52,1672,<sp>example, example
+53,611,<sp>if, if
+54,281,<sp>an, an
+55,9080,<sp>entitled, entitled
+56,6491,<sp>customer, customer
+57,2523,<sp>shows, shows
+58,510,<sp>up, up
+59,379,<sp>at, at
+60,616,<sp>my, my
+61,670,<sp>work, work
+62,290,<sp>and, and
+63,50286,  ,  
+64,9536,dem,dem
+65,1746,ands,ands
+66,284,<sp>to, to
+67,2740,<sp>speak, speak
+68,284,<sp>to, to
+69,616,<sp>my, my
+70,4706,<sp>manager, manager
+71,329,<sp>for, for
+72,257,<sp>a, a
+73,2829,<sp>simple, simple
+74,2071,<sp>issue, issue
+75,326,<sp>that, that
+76,314,<sp>I, I
+77,460,<sp>can, can
+78,10568,<sp>resolve, resolve
+79,13,.,.
+80,770,<sp>This, This
+81,4325,<sp>happens, happens
+82,319,<sp>on, on
+83,2048,<sp>almost, almost
+84,257,<sp>a, a
+85,4445,<sp>daily, daily
+86,19810,<sp>occurrence, occurrence
+87,290,<sp>and, and
+88,340,<sp>it, it
+89,1107,<sp>really, really
+90,1838,<sp>makes, makes
+91,502,<sp>me, me
+92,19424,<sp>....,....
+93,23998,<sp>Answer, Answer
+94,25,:,:

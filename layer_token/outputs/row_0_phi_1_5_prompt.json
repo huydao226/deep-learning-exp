@@ -1,0 +1,3147 @@
+{
+  "model_id": "microsoft/phi-1_5",
+  "device": "cuda",
+  "dataset_name": "enVent_gen_Data.csv",
+  "row_index": 0,
+  "emotion": "anger",
+  "source_text": "people get under my skin. Like for example if an entitled customer shows up at my work and  demands to speak to my manager for a simple issue that I can resolve. This happens on almost a daily occurrence and it really makes me ....",
+  "model_input": "Consider this list of emotions: anger, boredom, disgust, fear, guilt, joy, pride, relief, sadness, shame, surprise, trust, neutral. What are the inferred emotions in the following contexts? Context: people get under my skin. Like for example if an entitled customer shows up at my work and  demands to speak to my manager for a simple issue that I can resolve. This happens on almost a daily occurrence and it really makes me .... Answer:",
+  "prompt_mode": "classification_prompt",
+  "focus_token_index": 94,
+  "focus_token": ":",
+  "tokens": [
+    {
+      "position": 0,
+      "token_id": 19626,
+      "token": "Consider",
+      "decoded": "Consider"
+    },
+    {
+      "position": 1,
+      "token_id": 428,
+      "token": "<sp>this",
+      "decoded": " this"
+    },
+    {
+      "position": 2,
+      "token_id": 1351,
+      "token": "<sp>list",
+      "decoded": " list"
+    },
+    {
+      "position": 3,
+      "token_id": 286,
+      "token": "<sp>of",
+      "decoded": " of"
+    },
+    {
+      "position": 4,
+      "token_id": 10825,
+      "token": "<sp>emotions",
+      "decoded": " emotions"
+    },
+    {
+      "position": 5,
+      "token_id": 25,
+      "token": ":",
+      "decoded": ":"
+    },
+    {
+      "position": 6,
+      "token_id": 8993,
+      "token": "<sp>anger",
+      "decoded": " anger"
+    },
+    {
+      "position": 7,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 8,
+      "token_id": 43515,
+      "token": "<sp>boredom",
+      "decoded": " boredom"
+    },
+    {
+      "position": 9,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 10,
+      "token_id": 16234,
+      "token": "<sp>disgust",
+      "decoded": " disgust"
+    },
+    {
+      "position": 11,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 12,
+      "token_id": 3252,
+      "token": "<sp>fear",
+      "decoded": " fear"
+    },
+    {
+      "position": 13,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 14,
+      "token_id": 14934,
+      "token": "<sp>guilt",
+      "decoded": " guilt"
+    },
+    {
+      "position": 15,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 16,
+      "token_id": 8716,
+      "token": "<sp>joy",
+      "decoded": " joy"
+    },
+    {
+      "position": 17,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 18,
+      "token_id": 11293,
+      "token": "<sp>pride",
+      "decoded": " pride"
+    },
+    {
+      "position": 19,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 20,
+      "token_id": 8259,
+      "token": "<sp>relief",
+      "decoded": " relief"
+    },
+    {
+      "position": 21,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 22,
+      "token_id": 25303,
+      "token": "<sp>sadness",
+      "decoded": " sadness"
+    },
+    {
+      "position": 23,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 24,
+      "token_id": 10195,
+      "token": "<sp>shame",
+      "decoded": " shame"
+    },
+    {
+      "position": 25,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 26,
+      "token_id": 5975,
+      "token": "<sp>surprise",
+      "decoded": " surprise"
+    },
+    {
+      "position": 27,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 28,
+      "token_id": 3774,
+      "token": "<sp>trust",
+      "decoded": " trust"
+    },
+    {
+      "position": 29,
+      "token_id": 11,
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "position": 30,
+      "token_id": 8500,
+      "token": "<sp>neutral",
+      "decoded": " neutral"
+    },
+    {
+      "position": 31,
+      "token_id": 13,
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "position": 32,
+      "token_id": 1867,
+      "token": "<sp>What",
+      "decoded": " What"
+    },
+    {
+      "position": 33,
+      "token_id": 389,
+      "token": "<sp>are",
+      "decoded": " are"
+    },
+    {
+      "position": 34,
+      "token_id": 262,
+      "token": "<sp>the",
+      "decoded": " the"
+    },
+    {
+      "position": 35,
+      "token_id": 41240,
+      "token": "<sp>inferred",
+      "decoded": " inferred"
+    },
+    {
+      "position": 36,
+      "token_id": 10825,
+      "token": "<sp>emotions",
+      "decoded": " emotions"
+    },
+    {
+      "position": 37,
+      "token_id": 287,
+      "token": "<sp>in",
+      "decoded": " in"
+    },
+    {
+      "position": 38,
+      "token_id": 262,
+      "token": "<sp>the",
+      "decoded": " the"
+    },
+    {
+      "position": 39,
+      "token_id": 1708,
+      "token": "<sp>following",
+      "decoded": " following"
+    },
+    {
+      "position": 40,
+      "token_id": 26307,
+      "token": "<sp>contexts",
+      "decoded": " contexts"
+    },
+    {
+      "position": 41,
+      "token_id": 30,
+      "token": "?",
+      "decoded": "?"
+    },
+    {
+      "position": 42,
+      "token_id": 30532,
+      "token": "<sp>Context",
+      "decoded": " Context"
+    },
+    {
+      "position": 43,
+      "token_id": 25,
+      "token": ":",
+      "decoded": ":"
+    },
+    {
+      "position": 44,
+      "token_id": 661,
+      "token": "<sp>people",
+      "decoded": " people"
+    },
+    {
+      "position": 45,
+      "token_id": 651,
+      "token": "<sp>get",
+      "decoded": " get"
+    },
+    {
+      "position": 46,
+      "token_id": 739,
+      "token": "<sp>under",
+      "decoded": " under"
+    },
+    {
+      "position": 47,
+      "token_id": 616,
+      "token": "<sp>my",
+      "decoded": " my"
+    },
+    {
+      "position": 48,
+      "token_id": 4168,
+      "token": "<sp>skin",
+      "decoded": " skin"
+    },
+    {
+      "position": 49,
+      "token_id": 13,
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "position": 50,
+      "token_id": 4525,
+      "token": "<sp>Like",
+      "decoded": " Like"
+    },
+    {
+      "position": 51,
+      "token_id": 329,
+      "token": "<sp>for",
+      "decoded": " for"
+    },
+    {
+      "position": 52,
+      "token_id": 1672,
+      "token": "<sp>example",
+      "decoded": " example"
+    },
+    {
+      "position": 53,
+      "token_id": 611,
+      "token": "<sp>if",
+      "decoded": " if"
+    },
+    {
+      "position": 54,
+      "token_id": 281,
+      "token": "<sp>an",
+      "decoded": " an"
+    },
+    {
+      "position": 55,
+      "token_id": 9080,
+      "token": "<sp>entitled",
+      "decoded": " entitled"
+    },
+    {
+      "position": 56,
+      "token_id": 6491,
+      "token": "<sp>customer",
+      "decoded": " customer"
+    },
+    {
+      "position": 57,
+      "token_id": 2523,
+      "token": "<sp>shows",
+      "decoded": " shows"
+    },
+    {
+      "position": 58,
+      "token_id": 510,
+      "token": "<sp>up",
+      "decoded": " up"
+    },
+    {
+      "position": 59,
+      "token_id": 379,
+      "token": "<sp>at",
+      "decoded": " at"
+    },
+    {
+      "position": 60,
+      "token_id": 616,
+      "token": "<sp>my",
+      "decoded": " my"
+    },
+    {
+      "position": 61,
+      "token_id": 670,
+      "token": "<sp>work",
+      "decoded": " work"
+    },
+    {
+      "position": 62,
+      "token_id": 290,
+      "token": "<sp>and",
+      "decoded": " and"
+    },
+    {
+      "position": 63,
+      "token_id": 50286,
+      "token": "  ",
+      "decoded": "  "
+    },
+    {
+      "position": 64,
+      "token_id": 9536,
+      "token": "dem",
+      "decoded": "dem"
+    },
+    {
+      "position": 65,
+      "token_id": 1746,
+      "token": "ands",
+      "decoded": "ands"
+    },
+    {
+      "position": 66,
+      "token_id": 284,
+      "token": "<sp>to",
+      "decoded": " to"
+    },
+    {
+      "position": 67,
+      "token_id": 2740,
+      "token": "<sp>speak",
+      "decoded": " speak"
+    },
+    {
+      "position": 68,
+      "token_id": 284,
+      "token": "<sp>to",
+      "decoded": " to"
+    },
+    {
+      "position": 69,
+      "token_id": 616,
+      "token": "<sp>my",
+      "decoded": " my"
+    },
+    {
+      "position": 70,
+      "token_id": 4706,
+      "token": "<sp>manager",
+      "decoded": " manager"
+    },
+    {
+      "position": 71,
+      "token_id": 329,
+      "token": "<sp>for",
+      "decoded": " for"
+    },
+    {
+      "position": 72,
+      "token_id": 257,
+      "token": "<sp>a",
+      "decoded": " a"
+    },
+    {
+      "position": 73,
+      "token_id": 2829,
+      "token": "<sp>simple",
+      "decoded": " simple"
+    },
+    {
+      "position": 74,
+      "token_id": 2071,
+      "token": "<sp>issue",
+      "decoded": " issue"
+    },
+    {
+      "position": 75,
+      "token_id": 326,
+      "token": "<sp>that",
+      "decoded": " that"
+    },
+    {
+      "position": 76,
+      "token_id": 314,
+      "token": "<sp>I",
+      "decoded": " I"
+    },
+    {
+      "position": 77,
+      "token_id": 460,
+      "token": "<sp>can",
+      "decoded": " can"
+    },
+    {
+      "position": 78,
+      "token_id": 10568,
+      "token": "<sp>resolve",
+      "decoded": " resolve"
+    },
+    {
+      "position": 79,
+      "token_id": 13,
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "position": 80,
+      "token_id": 770,
+      "token": "<sp>This",
+      "decoded": " This"
+    },
+    {
+      "position": 81,
+      "token_id": 4325,
+      "token": "<sp>happens",
+      "decoded": " happens"
+    },
+    {
+      "position": 82,
+      "token_id": 319,
+      "token": "<sp>on",
+      "decoded": " on"
+    },
+    {
+      "position": 83,
+      "token_id": 2048,
+      "token": "<sp>almost",
+      "decoded": " almost"
+    },
+    {
+      "position": 84,
+      "token_id": 257,
+      "token": "<sp>a",
+      "decoded": " a"
+    },
+    {
+      "position": 85,
+      "token_id": 4445,
+      "token": "<sp>daily",
+      "decoded": " daily"
+    },
+    {
+      "position": 86,
+      "token_id": 19810,
+      "token": "<sp>occurrence",
+      "decoded": " occurrence"
+    },
+    {
+      "position": 87,
+      "token_id": 290,
+      "token": "<sp>and",
+      "decoded": " and"
+    },
+    {
+      "position": 88,
+      "token_id": 340,
+      "token": "<sp>it",
+      "decoded": " it"
+    },
+    {
+      "position": 89,
+      "token_id": 1107,
+      "token": "<sp>really",
+      "decoded": " really"
+    },
+    {
+      "position": 90,
+      "token_id": 1838,
+      "token": "<sp>makes",
+      "decoded": " makes"
+    },
+    {
+      "position": 91,
+      "token_id": 502,
+      "token": "<sp>me",
+      "decoded": " me"
+    },
+    {
+      "position": 92,
+      "token_id": 19424,
+      "token": "<sp>....",
+      "decoded": "...."
+    },
+    {
+      "position": 93,
+      "token_id": 23998,
+      "token": "<sp>Answer",
+      "decoded": " Answer"
+    },
+    {
+      "position": 94,
+      "token_id": 25,
+      "token": ":",
+      "decoded": ":"
+    }
+  ],
+  "top_next_tokens": [
+    {
+      "token_id": 46061,
+      "token": " Anger",
+      "probability": 0.15424899756908417
+    },
+    {
+      "token_id": 314,
+      "token": " I",
+      "probability": 0.0734335333108902
+    },
+    {
+      "token_id": 8993,
+      "token": " anger",
+      "probability": 0.06898441910743713
+    },
+    {
+      "token_id": 383,
+      "token": " The",
+      "probability": 0.06844757497310638
+    },
+    {
+      "token_id": 3167,
+      "token": " Dis",
+      "probability": 0.035233791917562485
+    },
+    {
+      "token_id": 2644,
+      "token": "...",
+      "probability": 0.031831081956624985
+    },
+    {
+      "token_id": 347,
+      "token": " B",
+      "probability": 0.02402736060321331
+    },
+    {
+      "token_id": 7954,
+      "token": " angry",
+      "probability": 0.022748645395040512
+    },
+    {
+      "token_id": 14285,
+      "token": " frustration",
+      "probability": 0.016643265262246132
+    },
+    {
+      "token_id": 1305,
+      "token": " Fr",
+      "probability": 0.015392503701150417
+    }
+  ],
+  "layers": [
+    {
+      "layer_index": 0,
+      "kind": "embedding",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 1.5785069465637207,
+      "token_norm_std": 0.2000056803226471,
+      "token_norm_max": 2.1136765480041504,
+      "focus_token_norm": 1.921172857284546,
+      "focus_token_mean": 0.0008849106961861253,
+      "focus_token_std": 0.04245346412062645,
+      "focus_token_max_abs": 0.490234375,
+      "focus_token_top_dims": [
+        {
+          "dim": 478,
+          "value": -0.490234375,
+          "abs_value": 0.490234375
+        },
+        {
+          "dim": 1490,
+          "value": -0.40185546875,
+          "abs_value": 0.40185546875
+        },
+        {
+          "dim": 1829,
+          "value": -0.385498046875,
+          "abs_value": 0.385498046875
+        },
+        {
+          "dim": 1315,
+          "value": -0.366943359375,
+          "abs_value": 0.366943359375
+        },
+        {
+          "dim": 1986,
+          "value": 0.356689453125,
+          "abs_value": 0.356689453125
+        },
+        {
+          "dim": 484,
+          "value": 0.34619140625,
+          "abs_value": 0.34619140625
+        },
+        {
+          "dim": 1970,
+          "value": 0.34228515625,
+          "abs_value": 0.34228515625
+        },
+        {
+          "dim": 1997,
+          "value": -0.315185546875,
+          "abs_value": 0.315185546875
+        }
+      ],
+      "focus_delta_l2": null,
+      "focus_delta_mean_abs": null,
+      "focus_cosine_to_previous": null,
+      "focus_delta_top_dims": []
+    },
+    {
+      "layer_index": 1,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 19.090368270874023,
+      "token_norm_std": 5.142910957336426,
+      "token_norm_max": 39.23065185546875,
+      "focus_token_norm": 15.208242416381836,
+      "focus_token_mean": -0.00907568633556366,
+      "focus_token_std": 0.3360172510147095,
+      "focus_token_max_abs": 5.5703125,
+      "focus_token_top_dims": [
+        {
+          "dim": 474,
+          "value": -5.5703125,
+          "abs_value": 5.5703125
+        },
+        {
+          "dim": 869,
+          "value": 4.12109375,
+          "abs_value": 4.12109375
+        },
+        {
+          "dim": 956,
+          "value": -3.162109375,
+          "abs_value": 3.162109375
+        },
+        {
+          "dim": 1129,
+          "value": -3.08984375,
+          "abs_value": 3.08984375
+        },
+        {
+          "dim": 293,
+          "value": -2.8671875,
+          "abs_value": 2.8671875
+        },
+        {
+          "dim": 575,
+          "value": -2.7265625,
+          "abs_value": 2.7265625
+        },
+        {
+          "dim": 941,
+          "value": -2.36328125,
+          "abs_value": 2.36328125
+        },
+        {
+          "dim": 185,
+          "value": -2.34375,
+          "abs_value": 2.34375
+        }
+      ],
+      "focus_delta_l2": 14.65643310546875,
+      "focus_delta_mean_abs": 0.1966465711593628,
+      "focus_cosine_to_previous": 0.3451748490333557,
+      "focus_delta_top_dims": [
+        {
+          "dim": 474,
+          "value": -5.43017578125,
+          "abs_value": 5.43017578125
+        },
+        {
+          "dim": 869,
+          "value": 4.0467529296875,
+          "abs_value": 4.0467529296875
+        },
+        {
+          "dim": 956,
+          "value": -3.1374053955078125,
+          "abs_value": 3.1374053955078125
+        },
+        {
+          "dim": 1129,
+          "value": -3.043426513671875,
+          "abs_value": 3.043426513671875
+        },
+        {
+          "dim": 293,
+          "value": -2.871379852294922,
+          "abs_value": 2.871379852294922
+        },
+        {
+          "dim": 575,
+          "value": -2.718597412109375,
+          "abs_value": 2.718597412109375
+        },
+        {
+          "dim": 941,
+          "value": -2.3350372314453125,
+          "abs_value": 2.3350372314453125
+        },
+        {
+          "dim": 185,
+          "value": -2.3274688720703125,
+          "abs_value": 2.3274688720703125
+        }
+      ]
+    },
+    {
+      "layer_index": 2,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 28.63474464416504,
+      "token_norm_std": 26.388309478759766,
+      "token_norm_max": 234.9025115966797,
+      "focus_token_norm": 19.234249114990234,
+      "focus_token_mean": -0.008943591266870499,
+      "focus_token_std": 0.42503055930137634,
+      "focus_token_max_abs": 6.15625,
+      "focus_token_top_dims": [
+        {
+          "dim": 474,
+          "value": -6.15625,
+          "abs_value": 6.15625
+        },
+        {
+          "dim": 869,
+          "value": 4.8203125,
+          "abs_value": 4.8203125
+        },
+        {
+          "dim": 956,
+          "value": -3.80078125,
+          "abs_value": 3.80078125
+        },
+        {
+          "dim": 1129,
+          "value": -3.291015625,
+          "abs_value": 3.291015625
+        },
+        {
+          "dim": 185,
+          "value": -3.0390625,
+          "abs_value": 3.0390625
+        },
+        {
+          "dim": 941,
+          "value": -2.90625,
+          "abs_value": 2.90625
+        },
+        {
+          "dim": 293,
+          "value": -2.48828125,
+          "abs_value": 2.48828125
+        },
+        {
+          "dim": 353,
+          "value": -2.45703125,
+          "abs_value": 2.45703125
+        }
+      ],
+      "focus_delta_l2": 8.372427940368652,
+      "focus_delta_mean_abs": 0.1436837762594223,
+      "focus_cosine_to_previous": 0.9078882932662964,
+      "focus_delta_top_dims": [
+        {
+          "dim": 725,
+          "value": -0.83734130859375,
+          "abs_value": 0.83734130859375
+        },
+        {
+          "dim": 353,
+          "value": -0.8203125,
+          "abs_value": 0.8203125
+        },
+        {
+          "dim": 1546,
+          "value": 0.78271484375,
+          "abs_value": 0.78271484375
+        },
+        {
+          "dim": 529,
+          "value": 0.7158203125,
+          "abs_value": 0.7158203125
+        },
+        {
+          "dim": 869,
+          "value": 0.69921875,
+          "abs_value": 0.69921875
+        },
+        {
+          "dim": 185,
+          "value": -0.6953125,
+          "abs_value": 0.6953125
+        },
+        {
+          "dim": 956,
+          "value": -0.638671875,
+          "abs_value": 0.638671875
+        },
+        {
+          "dim": 474,
+          "value": -0.5859375,
+          "abs_value": 0.5859375
+        }
+      ]
+    },
+    {
+      "layer_index": 3,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 42.09243392944336,
+      "token_norm_std": 85.98274993896484,
+      "token_norm_max": 666.0638427734375,
+      "focus_token_norm": 23.30628776550293,
+      "focus_token_mean": -0.011386912316083908,
+      "focus_token_std": 0.5150009393692017,
+      "focus_token_max_abs": 6.484375,
+      "focus_token_top_dims": [
+        {
+          "dim": 474,
+          "value": -6.484375,
+          "abs_value": 6.484375
+        },
+        {
+          "dim": 869,
+          "value": 5.05859375,
+          "abs_value": 5.05859375
+        },
+        {
+          "dim": 956,
+          "value": -4.61328125,
+          "abs_value": 4.61328125
+        },
+        {
+          "dim": 1129,
+          "value": -4.328125,
+          "abs_value": 4.328125
+        },
+        {
+          "dim": 293,
+          "value": -3.52734375,
+          "abs_value": 3.52734375
+        },
+        {
+          "dim": 575,
+          "value": -3.515625,
+          "abs_value": 3.515625
+        },
+        {
+          "dim": 185,
+          "value": -3.328125,
+          "abs_value": 3.328125
+        },
+        {
+          "dim": 941,
+          "value": -3.1953125,
+          "abs_value": 3.1953125
+        }
+      ],
+      "focus_delta_l2": 9.042719841003418,
+      "focus_delta_mean_abs": 0.15615332126617432,
+      "focus_cosine_to_previous": 0.9272893667221069,
+      "focus_delta_top_dims": [
+        {
+          "dim": 575,
+          "value": -1.08203125,
+          "abs_value": 1.08203125
+        },
+        {
+          "dim": 293,
+          "value": -1.0390625,
+          "abs_value": 1.0390625
+        },
+        {
+          "dim": 1129,
+          "value": -1.037109375,
+          "abs_value": 1.037109375
+        },
+        {
+          "dim": 956,
+          "value": -0.8125,
+          "abs_value": 0.8125
+        },
+        {
+          "dim": 353,
+          "value": -0.71875,
+          "abs_value": 0.71875
+        },
+        {
+          "dim": 113,
+          "value": 0.6904296875,
+          "abs_value": 0.6904296875
+        },
+        {
+          "dim": 168,
+          "value": 0.687744140625,
+          "abs_value": 0.687744140625
+        },
+        {
+          "dim": 1003,
+          "value": 0.678466796875,
+          "abs_value": 0.678466796875
+        }
+      ]
+    },
+    {
+      "layer_index": 4,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 48.803443908691406,
+      "token_norm_std": 98.84719848632812,
+      "token_norm_max": 766.3980102539062,
+      "focus_token_norm": 29.727123260498047,
+      "focus_token_mean": -0.011988401412963867,
+      "focus_token_std": 0.6569338440895081,
+      "focus_token_max_abs": 6.8515625,
+      "focus_token_top_dims": [
+        {
+          "dim": 474,
+          "value": -6.8515625,
+          "abs_value": 6.8515625
+        },
+        {
+          "dim": 575,
+          "value": -5.890625,
+          "abs_value": 5.890625
+        },
+        {
+          "dim": 293,
+          "value": -5.6953125,
+          "abs_value": 5.6953125
+        },
+        {
+          "dim": 956,
+          "value": -5.52734375,
+          "abs_value": 5.52734375
+        },
+        {
+          "dim": 869,
+          "value": 5.5,
+          "abs_value": 5.5
+        },
+        {
+          "dim": 1129,
+          "value": -4.9375,
+          "abs_value": 4.9375
+        },
+        {
+          "dim": 353,
+          "value": -3.771484375,
+          "abs_value": 3.771484375
+        },
+        {
+          "dim": 941,
+          "value": -3.611328125,
+          "abs_value": 3.611328125
+        }
+      ],
+      "focus_delta_l2": 14.364655494689941,
+      "focus_delta_mean_abs": 0.2487473338842392,
+      "focus_cosine_to_previous": 0.8808392286300659,
+      "focus_delta_top_dims": [
+        {
+          "dim": 575,
+          "value": -2.375,
+          "abs_value": 2.375
+        },
+        {
+          "dim": 293,
+          "value": -2.16796875,
+          "abs_value": 2.16796875
+        },
+        {
+          "dim": 1983,
+          "value": 0.99462890625,
+          "abs_value": 0.99462890625
+        },
+        {
+          "dim": 1131,
+          "value": 0.952392578125,
+          "abs_value": 0.952392578125
+        },
+        {
+          "dim": 956,
+          "value": -0.9140625,
+          "abs_value": 0.9140625
+        },
+        {
+          "dim": 1647,
+          "value": 0.90185546875,
+          "abs_value": 0.90185546875
+        },
+        {
+          "dim": 1728,
+          "value": 0.901611328125,
+          "abs_value": 0.901611328125
+        },
+        {
+          "dim": 298,
+          "value": 0.8992919921875,
+          "abs_value": 0.8992919921875
+        }
+      ]
+    },
+    {
+      "layer_index": 5,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 55.096282958984375,
+      "token_norm_std": 111.09600067138672,
+      "token_norm_max": 858.735595703125,
+      "focus_token_norm": 31.938987731933594,
+      "focus_token_mean": -0.011461369693279266,
+      "focus_token_std": 0.7058378458023071,
+      "focus_token_max_abs": 6.9453125,
+      "focus_token_top_dims": [
+        {
+          "dim": 474,
+          "value": -6.9453125,
+          "abs_value": 6.9453125
+        },
+        {
+          "dim": 575,
+          "value": -6.4921875,
+          "abs_value": 6.4921875
+        },
+        {
+          "dim": 956,
+          "value": -6.20703125,
+          "abs_value": 6.20703125
+        },
+        {
+          "dim": 293,
+          "value": -6.015625,
+          "abs_value": 6.015625
+        },
+        {
+          "dim": 1129,
+          "value": -5.75,
+          "abs_value": 5.75
+        },
+        {
+          "dim": 869,
+          "value": 5.71875,
+          "abs_value": 5.71875
+        },
+        {
+          "dim": 353,
+          "value": -4.09375,
+          "abs_value": 4.09375
+        },
+        {
+          "dim": 185,
+          "value": -3.896484375,
+          "abs_value": 3.896484375
+        }
+      ],
+      "focus_delta_l2": 12.458398818969727,
+      "focus_delta_mean_abs": 0.2206750065088272,
+      "focus_cosine_to_previous": 0.9208390712738037,
+      "focus_delta_top_dims": [
+        {
+          "dim": 773,
+          "value": 0.99365234375,
+          "abs_value": 0.99365234375
+        },
+        {
+          "dim": 497,
+          "value": -0.97265625,
+          "abs_value": 0.97265625
+        },
+        {
+          "dim": 2045,
+          "value": 0.9453125,
+          "abs_value": 0.9453125
+        },
+        {
+          "dim": 1413,
+          "value": -0.907470703125,
+          "abs_value": 0.907470703125
+        },
+        {
+          "dim": 978,
+          "value": 0.85107421875,
+          "abs_value": 0.85107421875
+        },
+        {
+          "dim": 1213,
+          "value": 0.8310546875,
+          "abs_value": 0.8310546875
+        },
+        {
+          "dim": 1496,
+          "value": 0.81787109375,
+          "abs_value": 0.81787109375
+        },
+        {
+          "dim": 1129,
+          "value": -0.8125,
+          "abs_value": 0.8125
+        }
+      ]
+    },
+    {
+      "layer_index": 6,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 60.35315704345703,
+      "token_norm_std": 116.65518951416016,
+      "token_norm_max": 905.3340454101562,
+      "focus_token_norm": 36.1541748046875,
+      "focus_token_mean": -0.011057130992412567,
+      "focus_token_std": 0.799020528793335,
+      "focus_token_max_abs": 6.828125,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -6.828125,
+          "abs_value": 6.828125
+        },
+        {
+          "dim": 474,
+          "value": -6.73828125,
+          "abs_value": 6.73828125
+        },
+        {
+          "dim": 956,
+          "value": -6.5234375,
+          "abs_value": 6.5234375
+        },
+        {
+          "dim": 293,
+          "value": -6.4921875,
+          "abs_value": 6.4921875
+        },
+        {
+          "dim": 869,
+          "value": 5.67578125,
+          "abs_value": 5.67578125
+        },
+        {
+          "dim": 1129,
+          "value": -5.6484375,
+          "abs_value": 5.6484375
+        },
+        {
+          "dim": 353,
+          "value": -4.44140625,
+          "abs_value": 4.44140625
+        },
+        {
+          "dim": 497,
+          "value": -4.25390625,
+          "abs_value": 4.25390625
+        }
+      ],
+      "focus_delta_l2": 15.720308303833008,
+      "focus_delta_mean_abs": 0.27993497252464294,
+      "focus_cosine_to_previous": 0.9006863832473755,
+      "focus_delta_top_dims": [
+        {
+          "dim": 402,
+          "value": 1.406005859375,
+          "abs_value": 1.406005859375
+        },
+        {
+          "dim": 1417,
+          "value": 1.11474609375,
+          "abs_value": 1.11474609375
+        },
+        {
+          "dim": 1389,
+          "value": 1.1044921875,
+          "abs_value": 1.1044921875
+        },
+        {
+          "dim": 1589,
+          "value": 1.08349609375,
+          "abs_value": 1.08349609375
+        },
+        {
+          "dim": 1201,
+          "value": 1.04998779296875,
+          "abs_value": 1.04998779296875
+        },
+        {
+          "dim": 1034,
+          "value": 1.025390625,
+          "abs_value": 1.025390625
+        },
+        {
+          "dim": 32,
+          "value": -1.0244140625,
+          "abs_value": 1.0244140625
+        },
+        {
+          "dim": 759,
+          "value": -1.0146484375,
+          "abs_value": 1.0146484375
+        }
+      ]
+    },
+    {
+      "layer_index": 7,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 64.85460662841797,
+      "token_norm_std": 119.17561340332031,
+      "token_norm_max": 930.134033203125,
+      "focus_token_norm": 38.74052429199219,
+      "focus_token_mean": -0.013052806258201599,
+      "focus_token_std": 0.8561622500419617,
+      "focus_token_max_abs": 7.1328125,
+      "focus_token_top_dims": [
+        {
+          "dim": 956,
+          "value": -7.1328125,
+          "abs_value": 7.1328125
+        },
+        {
+          "dim": 575,
+          "value": -6.95703125,
+          "abs_value": 6.95703125
+        },
+        {
+          "dim": 474,
+          "value": -6.140625,
+          "abs_value": 6.140625
+        },
+        {
+          "dim": 1129,
+          "value": -5.97265625,
+          "abs_value": 5.97265625
+        },
+        {
+          "dim": 869,
+          "value": 5.97265625,
+          "abs_value": 5.97265625
+        },
+        {
+          "dim": 293,
+          "value": -5.34375,
+          "abs_value": 5.34375
+        },
+        {
+          "dim": 497,
+          "value": -4.44921875,
+          "abs_value": 4.44921875
+        },
+        {
+          "dim": 353,
+          "value": -4.06640625,
+          "abs_value": 4.06640625
+        }
+      ],
+      "focus_delta_l2": 17.19141960144043,
+      "focus_delta_mean_abs": 0.3047545254230499,
+      "focus_cosine_to_previous": 0.8968837857246399,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1299,
+          "value": 1.32666015625,
+          "abs_value": 1.32666015625
+        },
+        {
+          "dim": 539,
+          "value": 1.271484375,
+          "abs_value": 1.271484375
+        },
+        {
+          "dim": 2044,
+          "value": 1.251953125,
+          "abs_value": 1.251953125
+        },
+        {
+          "dim": 1542,
+          "value": 1.17578125,
+          "abs_value": 1.17578125
+        },
+        {
+          "dim": 274,
+          "value": -1.171875,
+          "abs_value": 1.171875
+        },
+        {
+          "dim": 293,
+          "value": 1.1484375,
+          "abs_value": 1.1484375
+        },
+        {
+          "dim": 601,
+          "value": -1.13232421875,
+          "abs_value": 1.13232421875
+        },
+        {
+          "dim": 636,
+          "value": -1.10888671875,
+          "abs_value": 1.10888671875
+        }
+      ]
+    },
+    {
+      "layer_index": 8,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 69.6037826538086,
+      "token_norm_std": 121.05650329589844,
+      "token_norm_max": 950.9757690429688,
+      "focus_token_norm": 41.56651306152344,
+      "focus_token_mean": -0.014130271971225739,
+      "focus_token_std": 0.9186144471168518,
+      "focus_token_max_abs": 8.7265625,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -8.7265625,
+          "abs_value": 8.7265625
+        },
+        {
+          "dim": 956,
+          "value": -8.0703125,
+          "abs_value": 8.0703125
+        },
+        {
+          "dim": 293,
+          "value": -6.60546875,
+          "abs_value": 6.60546875
+        },
+        {
+          "dim": 1129,
+          "value": -6.453125,
+          "abs_value": 6.453125
+        },
+        {
+          "dim": 474,
+          "value": -6.265625,
+          "abs_value": 6.265625
+        },
+        {
+          "dim": 869,
+          "value": 6.109375,
+          "abs_value": 6.109375
+        },
+        {
+          "dim": 497,
+          "value": -4.4765625,
+          "abs_value": 4.4765625
+        },
+        {
+          "dim": 185,
+          "value": -3.931640625,
+          "abs_value": 3.931640625
+        }
+      ],
+      "focus_delta_l2": 16.82372283935547,
+      "focus_delta_mean_abs": 0.2958662509918213,
+      "focus_cosine_to_previous": 0.9145965576171875,
+      "focus_delta_top_dims": [
+        {
+          "dim": 575,
+          "value": -1.76953125,
+          "abs_value": 1.76953125
+        },
+        {
+          "dim": 709,
+          "value": 1.3603515625,
+          "abs_value": 1.3603515625
+        },
+        {
+          "dim": 1737,
+          "value": 1.300048828125,
+          "abs_value": 1.300048828125
+        },
+        {
+          "dim": 1780,
+          "value": -1.279052734375,
+          "abs_value": 1.279052734375
+        },
+        {
+          "dim": 293,
+          "value": -1.26171875,
+          "abs_value": 1.26171875
+        },
+        {
+          "dim": 145,
+          "value": 1.173828125,
+          "abs_value": 1.173828125
+        },
+        {
+          "dim": 2000,
+          "value": 1.1435546875,
+          "abs_value": 1.1435546875
+        },
+        {
+          "dim": 2001,
+          "value": -1.12841796875,
+          "abs_value": 1.12841796875
+        }
+      ]
+    },
+    {
+      "layer_index": 9,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 73.89743041992188,
+      "token_norm_std": 121.9660415649414,
+      "token_norm_max": 962.9080810546875,
+      "focus_token_norm": 44.78597640991211,
+      "focus_token_mean": -0.01782958209514618,
+      "focus_token_std": 0.9897205829620361,
+      "focus_token_max_abs": 10.0,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -10.0,
+          "abs_value": 10.0
+        },
+        {
+          "dim": 956,
+          "value": -8.828125,
+          "abs_value": 8.828125
+        },
+        {
+          "dim": 1129,
+          "value": -8.1328125,
+          "abs_value": 8.1328125
+        },
+        {
+          "dim": 293,
+          "value": -7.53125,
+          "abs_value": 7.53125
+        },
+        {
+          "dim": 474,
+          "value": -6.92578125,
+          "abs_value": 6.92578125
+        },
+        {
+          "dim": 869,
+          "value": 6.7578125,
+          "abs_value": 6.7578125
+        },
+        {
+          "dim": 497,
+          "value": -4.390625,
+          "abs_value": 4.390625
+        },
+        {
+          "dim": 353,
+          "value": -4.140625,
+          "abs_value": 4.140625
+        }
+      ],
+      "focus_delta_l2": 17.68495750427246,
+      "focus_delta_mean_abs": 0.31330227851867676,
+      "focus_cosine_to_previous": 0.9187812805175781,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1129,
+          "value": -1.6796875,
+          "abs_value": 1.6796875
+        },
+        {
+          "dim": 1801,
+          "value": -1.552734375,
+          "abs_value": 1.552734375
+        },
+        {
+          "dim": 1800,
+          "value": -1.43115234375,
+          "abs_value": 1.43115234375
+        },
+        {
+          "dim": 868,
+          "value": 1.42138671875,
+          "abs_value": 1.42138671875
+        },
+        {
+          "dim": 575,
+          "value": -1.2734375,
+          "abs_value": 1.2734375
+        },
+        {
+          "dim": 1464,
+          "value": -1.22265625,
+          "abs_value": 1.22265625
+        },
+        {
+          "dim": 200,
+          "value": -1.19525146484375,
+          "abs_value": 1.19525146484375
+        },
+        {
+          "dim": 2000,
+          "value": 1.1650390625,
+          "abs_value": 1.1650390625
+        }
+      ]
+    },
+    {
+      "layer_index": 10,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 78.38086700439453,
+      "token_norm_std": 122.64613342285156,
+      "token_norm_max": 973.5413818359375,
+      "focus_token_norm": 45.36357116699219,
+      "focus_token_mean": -0.01632694900035858,
+      "focus_token_std": 1.002514362335205,
+      "focus_token_max_abs": 9.578125,
+      "focus_token_top_dims": [
+        {
+          "dim": 956,
+          "value": -9.578125,
+          "abs_value": 9.578125
+        },
+        {
+          "dim": 575,
+          "value": -9.078125,
+          "abs_value": 9.078125
+        },
+        {
+          "dim": 1129,
+          "value": -8.3203125,
+          "abs_value": 8.3203125
+        },
+        {
+          "dim": 869,
+          "value": 7.0078125,
+          "abs_value": 7.0078125
+        },
+        {
+          "dim": 474,
+          "value": -6.93359375,
+          "abs_value": 6.93359375
+        },
+        {
+          "dim": 293,
+          "value": -6.15625,
+          "abs_value": 6.15625
+        },
+        {
+          "dim": 329,
+          "value": 4.125,
+          "abs_value": 4.125
+        },
+        {
+          "dim": 1614,
+          "value": 3.9609375,
+          "abs_value": 3.9609375
+        }
+      ],
+      "focus_delta_l2": 18.863969802856445,
+      "focus_delta_mean_abs": 0.3316037058830261,
+      "focus_cosine_to_previous": 0.9125054478645325,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1499,
+          "value": 1.60791015625,
+          "abs_value": 1.60791015625
+        },
+        {
+          "dim": 1119,
+          "value": -1.576171875,
+          "abs_value": 1.576171875
+        },
+        {
+          "dim": 795,
+          "value": -1.386962890625,
+          "abs_value": 1.386962890625
+        },
+        {
+          "dim": 293,
+          "value": 1.375,
+          "abs_value": 1.375
+        },
+        {
+          "dim": 1789,
+          "value": -1.35400390625,
+          "abs_value": 1.35400390625
+        },
+        {
+          "dim": 117,
+          "value": 1.322265625,
+          "abs_value": 1.322265625
+        },
+        {
+          "dim": 354,
+          "value": -1.314453125,
+          "abs_value": 1.314453125
+        },
+        {
+          "dim": 1336,
+          "value": 1.310546875,
+          "abs_value": 1.310546875
+        }
+      ]
+    },
+    {
+      "layer_index": 11,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 83.61465454101562,
+      "token_norm_std": 122.92939758300781,
+      "token_norm_max": 982.5443115234375,
+      "focus_token_norm": 51.05647659301758,
+      "focus_token_mean": -0.013494294136762619,
+      "focus_token_std": 1.1283942461013794,
+      "focus_token_max_abs": 10.375,
+      "focus_token_top_dims": [
+        {
+          "dim": 956,
+          "value": -10.375,
+          "abs_value": 10.375
+        },
+        {
+          "dim": 1129,
+          "value": -8.625,
+          "abs_value": 8.625
+        },
+        {
+          "dim": 575,
+          "value": -8.5390625,
+          "abs_value": 8.5390625
+        },
+        {
+          "dim": 869,
+          "value": 7.03515625,
+          "abs_value": 7.03515625
+        },
+        {
+          "dim": 474,
+          "value": -7.03515625,
+          "abs_value": 7.03515625
+        },
+        {
+          "dim": 293,
+          "value": -6.4765625,
+          "abs_value": 6.4765625
+        },
+        {
+          "dim": 1614,
+          "value": 5.859375,
+          "abs_value": 5.859375
+        },
+        {
+          "dim": 329,
+          "value": 4.8125,
+          "abs_value": 4.8125
+        }
+      ],
+      "focus_delta_l2": 23.041391372680664,
+      "focus_delta_mean_abs": 0.40659117698669434,
+      "focus_cosine_to_previous": 0.8923845291137695,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1614,
+          "value": 1.8984375,
+          "abs_value": 1.8984375
+        },
+        {
+          "dim": 245,
+          "value": -1.8935546875,
+          "abs_value": 1.8935546875
+        },
+        {
+          "dim": 1996,
+          "value": -1.7347412109375,
+          "abs_value": 1.7347412109375
+        },
+        {
+          "dim": 188,
+          "value": 1.63916015625,
+          "abs_value": 1.63916015625
+        },
+        {
+          "dim": 1546,
+          "value": -1.599609375,
+          "abs_value": 1.599609375
+        },
+        {
+          "dim": 599,
+          "value": -1.4873046875,
+          "abs_value": 1.4873046875
+        },
+        {
+          "dim": 452,
+          "value": 1.4853515625,
+          "abs_value": 1.4853515625
+        },
+        {
+          "dim": 1216,
+          "value": -1.478515625,
+          "abs_value": 1.478515625
+        }
+      ]
+    },
+    {
+      "layer_index": 12,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 88.86058044433594,
+      "token_norm_std": 123.11782836914062,
+      "token_norm_max": 989.9611206054688,
+      "focus_token_norm": 58.63490676879883,
+      "focus_token_mean": -0.012621015310287476,
+      "focus_token_std": 1.2959156036376953,
+      "focus_token_max_abs": 11.640625,
+      "focus_token_top_dims": [
+        {
+          "dim": 956,
+          "value": -11.640625,
+          "abs_value": 11.640625
+        },
+        {
+          "dim": 1129,
+          "value": -10.3984375,
+          "abs_value": 10.3984375
+        },
+        {
+          "dim": 575,
+          "value": -10.1796875,
+          "abs_value": 10.1796875
+        },
+        {
+          "dim": 293,
+          "value": -10.0546875,
+          "abs_value": 10.0546875
+        },
+        {
+          "dim": 1614,
+          "value": 7.29296875,
+          "abs_value": 7.29296875
+        },
+        {
+          "dim": 869,
+          "value": 6.84765625,
+          "abs_value": 6.84765625
+        },
+        {
+          "dim": 474,
+          "value": -6.72265625,
+          "abs_value": 6.72265625
+        },
+        {
+          "dim": 329,
+          "value": 4.98828125,
+          "abs_value": 4.98828125
+        }
+      ],
+      "focus_delta_l2": 27.00777244567871,
+      "focus_delta_mean_abs": 0.4716333746910095,
+      "focus_cosine_to_previous": 0.8877662420272827,
+      "focus_delta_top_dims": [
+        {
+          "dim": 293,
+          "value": -3.578125,
+          "abs_value": 3.578125
+        },
+        {
+          "dim": 649,
+          "value": -1.96630859375,
+          "abs_value": 1.96630859375
+        },
+        {
+          "dim": 320,
+          "value": 1.9638671875,
+          "abs_value": 1.9638671875
+        },
+        {
+          "dim": 892,
+          "value": -1.876953125,
+          "abs_value": 1.876953125
+        },
+        {
+          "dim": 1037,
+          "value": 1.873046875,
+          "abs_value": 1.873046875
+        },
+        {
+          "dim": 1829,
+          "value": -1.798828125,
+          "abs_value": 1.798828125
+        },
+        {
+          "dim": 1129,
+          "value": -1.7734375,
+          "abs_value": 1.7734375
+        },
+        {
+          "dim": 1130,
+          "value": -1.759765625,
+          "abs_value": 1.759765625
+        }
+      ]
+    },
+    {
+      "layer_index": 13,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 95.26795959472656,
+      "token_norm_std": 122.92434692382812,
+      "token_norm_max": 995.9830932617188,
+      "focus_token_norm": 63.70022201538086,
+      "focus_token_mean": -0.016217142343521118,
+      "focus_token_std": 1.4078396558761597,
+      "focus_token_max_abs": 13.15625,
+      "focus_token_top_dims": [
+        {
+          "dim": 956,
+          "value": -13.15625,
+          "abs_value": 13.15625
+        },
+        {
+          "dim": 293,
+          "value": -12.4375,
+          "abs_value": 12.4375
+        },
+        {
+          "dim": 575,
+          "value": -11.8203125,
+          "abs_value": 11.8203125
+        },
+        {
+          "dim": 1129,
+          "value": -11.40625,
+          "abs_value": 11.40625
+        },
+        {
+          "dim": 1614,
+          "value": 9.1015625,
+          "abs_value": 9.1015625
+        },
+        {
+          "dim": 869,
+          "value": 6.96484375,
+          "abs_value": 6.96484375
+        },
+        {
+          "dim": 474,
+          "value": -6.4921875,
+          "abs_value": 6.4921875
+        },
+        {
+          "dim": 329,
+          "value": 5.765625,
+          "abs_value": 5.765625
+        }
+      ],
+      "focus_delta_l2": 23.845666885375977,
+      "focus_delta_mean_abs": 0.4170239567756653,
+      "focus_cosine_to_previous": 0.927315890789032,
+      "focus_delta_top_dims": [
+        {
+          "dim": 293,
+          "value": -2.3828125,
+          "abs_value": 2.3828125
+        },
+        {
+          "dim": 962,
+          "value": 1.912109375,
+          "abs_value": 1.912109375
+        },
+        {
+          "dim": 1546,
+          "value": -1.83203125,
+          "abs_value": 1.83203125
+        },
+        {
+          "dim": 58,
+          "value": 1.822265625,
+          "abs_value": 1.822265625
+        },
+        {
+          "dim": 1614,
+          "value": 1.80859375,
+          "abs_value": 1.80859375
+        },
+        {
+          "dim": 1445,
+          "value": -1.779296875,
+          "abs_value": 1.779296875
+        },
+        {
+          "dim": 1048,
+          "value": 1.775390625,
+          "abs_value": 1.775390625
+        },
+        {
+          "dim": 1454,
+          "value": -1.7138671875,
+          "abs_value": 1.7138671875
+        }
+      ]
+    },
+    {
+      "layer_index": 14,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 101.75577545166016,
+      "token_norm_std": 122.41609954833984,
+      "token_norm_max": 999.9568481445312,
+      "focus_token_norm": 71.94548797607422,
+      "focus_token_mean": -0.019369617104530334,
+      "focus_token_std": 1.5900557041168213,
+      "focus_token_max_abs": 17.015625,
+      "focus_token_top_dims": [
+        {
+          "dim": 293,
+          "value": -17.015625,
+          "abs_value": 17.015625
+        },
+        {
+          "dim": 575,
+          "value": -15.140625,
+          "abs_value": 15.140625
+        },
+        {
+          "dim": 1129,
+          "value": -14.9453125,
+          "abs_value": 14.9453125
+        },
+        {
+          "dim": 956,
+          "value": -14.421875,
+          "abs_value": 14.421875
+        },
+        {
+          "dim": 1614,
+          "value": 11.9765625,
+          "abs_value": 11.9765625
+        },
+        {
+          "dim": 869,
+          "value": 7.67578125,
+          "abs_value": 7.67578125
+        },
+        {
+          "dim": 329,
+          "value": 6.79296875,
+          "abs_value": 6.79296875
+        },
+        {
+          "dim": 474,
+          "value": -6.265625,
+          "abs_value": 6.265625
+        }
+      ],
+      "focus_delta_l2": 26.81216049194336,
+      "focus_delta_mean_abs": 0.4645095467567444,
+      "focus_cosine_to_previous": 0.9289856553077698,
+      "focus_delta_top_dims": [
+        {
+          "dim": 293,
+          "value": -4.578125,
+          "abs_value": 4.578125
+        },
+        {
+          "dim": 1129,
+          "value": -3.5390625,
+          "abs_value": 3.5390625
+        },
+        {
+          "dim": 575,
+          "value": -3.3203125,
+          "abs_value": 3.3203125
+        },
+        {
+          "dim": 1614,
+          "value": 2.875,
+          "abs_value": 2.875
+        },
+        {
+          "dim": 151,
+          "value": 1.928466796875,
+          "abs_value": 1.928466796875
+        },
+        {
+          "dim": 1583,
+          "value": -1.8984375,
+          "abs_value": 1.8984375
+        },
+        {
+          "dim": 1904,
+          "value": -1.732421875,
+          "abs_value": 1.732421875
+        },
+        {
+          "dim": 2044,
+          "value": -1.7109375,
+          "abs_value": 1.7109375
+        }
+      ]
+    },
+    {
+      "layer_index": 15,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 109.52888488769531,
+      "token_norm_std": 121.71310424804688,
+      "token_norm_max": 1004.3949584960938,
+      "focus_token_norm": 79.52320861816406,
+      "focus_token_mean": -0.021032512187957764,
+      "focus_token_std": 1.757534384727478,
+      "focus_token_max_abs": 22.203125,
+      "focus_token_top_dims": [
+        {
+          "dim": 293,
+          "value": -22.203125,
+          "abs_value": 22.203125
+        },
+        {
+          "dim": 575,
+          "value": -20.25,
+          "abs_value": 20.25
+        },
+        {
+          "dim": 1129,
+          "value": -18.140625,
+          "abs_value": 18.140625
+        },
+        {
+          "dim": 956,
+          "value": -15.6640625,
+          "abs_value": 15.6640625
+        },
+        {
+          "dim": 1614,
+          "value": 15.3203125,
+          "abs_value": 15.3203125
+        },
+        {
+          "dim": 869,
+          "value": 8.0078125,
+          "abs_value": 8.0078125
+        },
+        {
+          "dim": 329,
+          "value": 7.67578125,
+          "abs_value": 7.67578125
+        },
+        {
+          "dim": 474,
+          "value": -6.31640625,
+          "abs_value": 6.31640625
+        }
+      ],
+      "focus_delta_l2": 25.212217330932617,
+      "focus_delta_mean_abs": 0.4234052896499634,
+      "focus_cosine_to_previous": 0.9494667053222656,
+      "focus_delta_top_dims": [
+        {
+          "dim": 293,
+          "value": -5.1875,
+          "abs_value": 5.1875
+        },
+        {
+          "dim": 575,
+          "value": -5.109375,
+          "abs_value": 5.109375
+        },
+        {
+          "dim": 1614,
+          "value": 3.34375,
+          "abs_value": 3.34375
+        },
+        {
+          "dim": 1129,
+          "value": -3.1953125,
+          "abs_value": 3.1953125
+        },
+        {
+          "dim": 263,
+          "value": 1.9375,
+          "abs_value": 1.9375
+        },
+        {
+          "dim": 1832,
+          "value": 1.83984375,
+          "abs_value": 1.83984375
+        },
+        {
+          "dim": 392,
+          "value": -1.81640625,
+          "abs_value": 1.81640625
+        },
+        {
+          "dim": 1725,
+          "value": -1.708984375,
+          "abs_value": 1.708984375
+        }
+      ]
+    },
+    {
+      "layer_index": 16,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 117.51869201660156,
+      "token_norm_std": 120.70500183105469,
+      "token_norm_max": 1006.6793823242188,
+      "focus_token_norm": 91.37852478027344,
+      "focus_token_mean": -0.02324773371219635,
+      "focus_token_std": 2.0195584297180176,
+      "focus_token_max_abs": 28.609375,
+      "focus_token_top_dims": [
+        {
+          "dim": 293,
+          "value": -28.609375,
+          "abs_value": 28.609375
+        },
+        {
+          "dim": 575,
+          "value": -27.75,
+          "abs_value": 27.75
+        },
+        {
+          "dim": 1614,
+          "value": 23.859375,
+          "abs_value": 23.859375
+        },
+        {
+          "dim": 1129,
+          "value": -21.796875,
+          "abs_value": 21.796875
+        },
+        {
+          "dim": 956,
+          "value": -17.328125,
+          "abs_value": 17.328125
+        },
+        {
+          "dim": 329,
+          "value": 8.6328125,
+          "abs_value": 8.6328125
+        },
+        {
+          "dim": 869,
+          "value": 8.0390625,
+          "abs_value": 8.0390625
+        },
+        {
+          "dim": 962,
+          "value": 6.05859375,
+          "abs_value": 6.05859375
+        }
+      ],
+      "focus_delta_l2": 29.468271255493164,
+      "focus_delta_mean_abs": 0.4682718813419342,
+      "focus_cosine_to_previous": 0.9499200582504272,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1614,
+          "value": 8.5390625,
+          "abs_value": 8.5390625
+        },
+        {
+          "dim": 575,
+          "value": -7.5,
+          "abs_value": 7.5
+        },
+        {
+          "dim": 293,
+          "value": -6.40625,
+          "abs_value": 6.40625
+        },
+        {
+          "dim": 1129,
+          "value": -3.65625,
+          "abs_value": 3.65625
+        },
+        {
+          "dim": 600,
+          "value": -2.58984375,
+          "abs_value": 2.58984375
+        },
+        {
+          "dim": 763,
+          "value": 2.212890625,
+          "abs_value": 2.212890625
+        },
+        {
+          "dim": 519,
+          "value": 2.0234375,
+          "abs_value": 2.0234375
+        },
+        {
+          "dim": 234,
+          "value": 1.96484375,
+          "abs_value": 1.96484375
+        }
+      ]
+    },
+    {
+      "layer_index": 17,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 127.91290283203125,
+      "token_norm_std": 118.73836517333984,
+      "token_norm_max": 1004.2664794921875,
+      "focus_token_norm": 106.03728485107422,
+      "focus_token_mean": -0.02627485990524292,
+      "focus_token_std": 2.3435397148132324,
+      "focus_token_max_abs": 35.84375,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -35.84375,
+          "abs_value": 35.84375
+        },
+        {
+          "dim": 293,
+          "value": -35.75,
+          "abs_value": 35.75
+        },
+        {
+          "dim": 1614,
+          "value": 32.03125,
+          "abs_value": 32.03125
+        },
+        {
+          "dim": 1129,
+          "value": -25.859375,
+          "abs_value": 25.859375
+        },
+        {
+          "dim": 956,
+          "value": -20.09375,
+          "abs_value": 20.09375
+        },
+        {
+          "dim": 329,
+          "value": 9.8828125,
+          "abs_value": 9.8828125
+        },
+        {
+          "dim": 869,
+          "value": 7.65234375,
+          "abs_value": 7.65234375
+        },
+        {
+          "dim": 599,
+          "value": -6.890625,
+          "abs_value": 6.890625
+        }
+      ],
+      "focus_delta_l2": 30.58619499206543,
+      "focus_delta_mean_abs": 0.4848860204219818,
+      "focus_cosine_to_previous": 0.9628134965896606,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1614,
+          "value": 8.171875,
+          "abs_value": 8.171875
+        },
+        {
+          "dim": 575,
+          "value": -8.09375,
+          "abs_value": 8.09375
+        },
+        {
+          "dim": 293,
+          "value": -7.140625,
+          "abs_value": 7.140625
+        },
+        {
+          "dim": 1129,
+          "value": -4.0625,
+          "abs_value": 4.0625
+        },
+        {
+          "dim": 956,
+          "value": -2.765625,
+          "abs_value": 2.765625
+        },
+        {
+          "dim": 1817,
+          "value": -2.306640625,
+          "abs_value": 2.306640625
+        },
+        {
+          "dim": 232,
+          "value": -2.01171875,
+          "abs_value": 2.01171875
+        },
+        {
+          "dim": 747,
+          "value": -1.9375,
+          "abs_value": 1.9375
+        }
+      ]
+    },
+    {
+      "layer_index": 18,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 139.59097290039062,
+      "token_norm_std": 115.97837829589844,
+      "token_norm_max": 997.97509765625,
+      "focus_token_norm": 120.65107727050781,
+      "focus_token_mean": -0.030529767274856567,
+      "focus_token_std": 2.666513442993164,
+      "focus_token_max_abs": 43.625,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -43.625,
+          "abs_value": 43.625
+        },
+        {
+          "dim": 293,
+          "value": -40.625,
+          "abs_value": 40.625
+        },
+        {
+          "dim": 1614,
+          "value": 40.53125,
+          "abs_value": 40.53125
+        },
+        {
+          "dim": 1129,
+          "value": -29.890625,
+          "abs_value": 29.890625
+        },
+        {
+          "dim": 956,
+          "value": -22.0,
+          "abs_value": 22.0
+        },
+        {
+          "dim": 329,
+          "value": 10.03125,
+          "abs_value": 10.03125
+        },
+        {
+          "dim": 869,
+          "value": 7.6875,
+          "abs_value": 7.6875
+        },
+        {
+          "dim": 599,
+          "value": -7.06640625,
+          "abs_value": 7.06640625
+        }
+      ],
+      "focus_delta_l2": 31.363279342651367,
+      "focus_delta_mean_abs": 0.5127487182617188,
+      "focus_cosine_to_previous": 0.9699028730392456,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1614,
+          "value": 8.5,
+          "abs_value": 8.5
+        },
+        {
+          "dim": 575,
+          "value": -7.78125,
+          "abs_value": 7.78125
+        },
+        {
+          "dim": 293,
+          "value": -4.875,
+          "abs_value": 4.875
+        },
+        {
+          "dim": 1129,
+          "value": -4.03125,
+          "abs_value": 4.03125
+        },
+        {
+          "dim": 862,
+          "value": 3.8740234375,
+          "abs_value": 3.8740234375
+        },
+        {
+          "dim": 303,
+          "value": 2.14794921875,
+          "abs_value": 2.14794921875
+        },
+        {
+          "dim": 1792,
+          "value": -2.134765625,
+          "abs_value": 2.134765625
+        },
+        {
+          "dim": 1263,
+          "value": 2.12109375,
+          "abs_value": 2.12109375
+        }
+      ]
+    },
+    {
+      "layer_index": 19,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 151.93820190429688,
+      "token_norm_std": 112.07186126708984,
+      "token_norm_max": 983.48779296875,
+      "focus_token_norm": 135.84884643554688,
+      "focus_token_mean": -0.02849578857421875,
+      "focus_token_std": 3.0024614334106445,
+      "focus_token_max_abs": 47.8125,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -47.8125,
+          "abs_value": 47.8125
+        },
+        {
+          "dim": 1614,
+          "value": 46.375,
+          "abs_value": 46.375
+        },
+        {
+          "dim": 293,
+          "value": -43.0625,
+          "abs_value": 43.0625
+        },
+        {
+          "dim": 1129,
+          "value": -33.6875,
+          "abs_value": 33.6875
+        },
+        {
+          "dim": 956,
+          "value": -25.0,
+          "abs_value": 25.0
+        },
+        {
+          "dim": 329,
+          "value": 11.09375,
+          "abs_value": 11.09375
+        },
+        {
+          "dim": 1263,
+          "value": 9.421875,
+          "abs_value": 9.421875
+        },
+        {
+          "dim": 263,
+          "value": 9.2890625,
+          "abs_value": 9.2890625
+        }
+      ],
+      "focus_delta_l2": 35.28032684326172,
+      "focus_delta_mean_abs": 0.6091964244842529,
+      "focus_cosine_to_previous": 0.9690752029418945,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1614,
+          "value": 5.84375,
+          "abs_value": 5.84375
+        },
+        {
+          "dim": 575,
+          "value": -4.1875,
+          "abs_value": 4.1875
+        },
+        {
+          "dim": 263,
+          "value": 4.0078125,
+          "abs_value": 4.0078125
+        },
+        {
+          "dim": 1129,
+          "value": -3.796875,
+          "abs_value": 3.796875
+        },
+        {
+          "dim": 956,
+          "value": -3.0,
+          "abs_value": 3.0
+        },
+        {
+          "dim": 1263,
+          "value": 2.93359375,
+          "abs_value": 2.93359375
+        },
+        {
+          "dim": 133,
+          "value": 2.91015625,
+          "abs_value": 2.91015625
+        },
+        {
+          "dim": 896,
+          "value": -2.720703125,
+          "abs_value": 2.720703125
+        }
+      ]
+    },
+    {
+      "layer_index": 20,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 164.35894775390625,
+      "token_norm_std": 105.32499694824219,
+      "token_norm_max": 951.062744140625,
+      "focus_token_norm": 153.79364013671875,
+      "focus_token_mean": -0.032906413078308105,
+      "focus_token_std": 3.399061918258667,
+      "focus_token_max_abs": 54.375,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -54.375,
+          "abs_value": 54.375
+        },
+        {
+          "dim": 1614,
+          "value": 53.625,
+          "abs_value": 53.625
+        },
+        {
+          "dim": 293,
+          "value": -47.71875,
+          "abs_value": 47.71875
+        },
+        {
+          "dim": 1129,
+          "value": -38.5625,
+          "abs_value": 38.5625
+        },
+        {
+          "dim": 956,
+          "value": -27.8125,
+          "abs_value": 27.8125
+        },
+        {
+          "dim": 329,
+          "value": 12.875,
+          "abs_value": 12.875
+        },
+        {
+          "dim": 1263,
+          "value": 12.78125,
+          "abs_value": 12.78125
+        },
+        {
+          "dim": 862,
+          "value": 12.5625,
+          "abs_value": 12.5625
+        }
+      ],
+      "focus_delta_l2": 36.58436965942383,
+      "focus_delta_mean_abs": 0.6065201759338379,
+      "focus_cosine_to_previous": 0.9756755232810974,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1614,
+          "value": 7.25,
+          "abs_value": 7.25
+        },
+        {
+          "dim": 862,
+          "value": 6.69140625,
+          "abs_value": 6.69140625
+        },
+        {
+          "dim": 575,
+          "value": -6.5625,
+          "abs_value": 6.5625
+        },
+        {
+          "dim": 1129,
+          "value": -4.875,
+          "abs_value": 4.875
+        },
+        {
+          "dim": 293,
+          "value": -4.65625,
+          "abs_value": 4.65625
+        },
+        {
+          "dim": 778,
+          "value": -4.59375,
+          "abs_value": 4.59375
+        },
+        {
+          "dim": 1263,
+          "value": 3.359375,
+          "abs_value": 3.359375
+        },
+        {
+          "dim": 896,
+          "value": -2.94921875,
+          "abs_value": 2.94921875
+        }
+      ]
+    },
+    {
+      "layer_index": 21,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 177.77017211914062,
+      "token_norm_std": 92.62493896484375,
+      "token_norm_max": 882.3650512695312,
+      "focus_token_norm": 172.44482421875,
+      "focus_token_mean": -0.031524330377578735,
+      "focus_token_std": 3.811328172683716,
+      "focus_token_max_abs": 59.28125,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -59.28125,
+          "abs_value": 59.28125
+        },
+        {
+          "dim": 1614,
+          "value": 58.75,
+          "abs_value": 58.75
+        },
+        {
+          "dim": 293,
+          "value": -51.0625,
+          "abs_value": 51.0625
+        },
+        {
+          "dim": 1129,
+          "value": -42.1875,
+          "abs_value": 42.1875
+        },
+        {
+          "dim": 956,
+          "value": -30.890625,
+          "abs_value": 30.890625
+        },
+        {
+          "dim": 1263,
+          "value": 19.125,
+          "abs_value": 19.125
+        },
+        {
+          "dim": 862,
+          "value": 15.8671875,
+          "abs_value": 15.8671875
+        },
+        {
+          "dim": 263,
+          "value": 15.34375,
+          "abs_value": 15.34375
+        }
+      ],
+      "focus_delta_l2": 37.65566635131836,
+      "focus_delta_mean_abs": 0.6347297430038452,
+      "focus_cosine_to_previous": 0.979825496673584,
+      "focus_delta_top_dims": [
+        {
+          "dim": 1263,
+          "value": 6.34375,
+          "abs_value": 6.34375
+        },
+        {
+          "dim": 1614,
+          "value": 5.125,
+          "abs_value": 5.125
+        },
+        {
+          "dim": 575,
+          "value": -4.90625,
+          "abs_value": 4.90625
+        },
+        {
+          "dim": 778,
+          "value": -4.6953125,
+          "abs_value": 4.6953125
+        },
+        {
+          "dim": 1129,
+          "value": -3.625,
+          "abs_value": 3.625
+        },
+        {
+          "dim": 293,
+          "value": -3.34375,
+          "abs_value": 3.34375
+        },
+        {
+          "dim": 862,
+          "value": 3.3046875,
+          "abs_value": 3.3046875
+        },
+        {
+          "dim": 886,
+          "value": -3.29296875,
+          "abs_value": 3.29296875
+        }
+      ]
+    },
+    {
+      "layer_index": 22,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 191.90406799316406,
+      "token_norm_std": 71.21134185791016,
+      "token_norm_max": 749.4127807617188,
+      "focus_token_norm": 195.31744384765625,
+      "focus_token_mean": -0.0429362952709198,
+      "focus_token_std": 4.316786766052246,
+      "focus_token_max_abs": 67.875,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -67.875,
+          "abs_value": 67.875
+        },
+        {
+          "dim": 1614,
+          "value": 66.875,
+          "abs_value": 66.875
+        },
+        {
+          "dim": 293,
+          "value": -53.46875,
+          "abs_value": 53.46875
+        },
+        {
+          "dim": 1129,
+          "value": -48.0,
+          "abs_value": 48.0
+        },
+        {
+          "dim": 956,
+          "value": -38.5625,
+          "abs_value": 38.5625
+        },
+        {
+          "dim": 1263,
+          "value": 24.25,
+          "abs_value": 24.25
+        },
+        {
+          "dim": 263,
+          "value": 20.65625,
+          "abs_value": 20.65625
+        },
+        {
+          "dim": 862,
+          "value": 15.84375,
+          "abs_value": 15.84375
+        }
+      ],
+      "focus_delta_l2": 43.307647705078125,
+      "focus_delta_mean_abs": 0.7131375074386597,
+      "focus_cosine_to_previous": 0.9799234867095947,
+      "focus_delta_top_dims": [
+        {
+          "dim": 575,
+          "value": -8.59375,
+          "abs_value": 8.59375
+        },
+        {
+          "dim": 1614,
+          "value": 8.125,
+          "abs_value": 8.125
+        },
+        {
+          "dim": 956,
+          "value": -7.671875,
+          "abs_value": 7.671875
+        },
+        {
+          "dim": 1129,
+          "value": -5.8125,
+          "abs_value": 5.8125
+        },
+        {
+          "dim": 263,
+          "value": 5.3125,
+          "abs_value": 5.3125
+        },
+        {
+          "dim": 1263,
+          "value": 5.125,
+          "abs_value": 5.125
+        },
+        {
+          "dim": 962,
+          "value": -4.8046875,
+          "abs_value": 4.8046875
+        },
+        {
+          "dim": 886,
+          "value": -4.40625,
+          "abs_value": 4.40625
+        }
+      ]
+    },
+    {
+      "layer_index": 23,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 209.69390869140625,
+      "token_norm_std": 41.99142837524414,
+      "token_norm_max": 531.4292602539062,
+      "focus_token_norm": 220.24403381347656,
+      "focus_token_mean": -0.05088642239570618,
+      "focus_token_std": 4.867673873901367,
+      "focus_token_max_abs": 78.3125,
+      "focus_token_top_dims": [
+        {
+          "dim": 575,
+          "value": -78.3125,
+          "abs_value": 78.3125
+        },
+        {
+          "dim": 1614,
+          "value": 78.0625,
+          "abs_value": 78.0625
+        },
+        {
+          "dim": 293,
+          "value": -63.4375,
+          "abs_value": 63.4375
+        },
+        {
+          "dim": 956,
+          "value": -58.84375,
+          "abs_value": 58.84375
+        },
+        {
+          "dim": 1129,
+          "value": -52.625,
+          "abs_value": 52.625
+        },
+        {
+          "dim": 1263,
+          "value": 28.203125,
+          "abs_value": 28.203125
+        },
+        {
+          "dim": 862,
+          "value": 23.578125,
+          "abs_value": 23.578125
+        },
+        {
+          "dim": 263,
+          "value": 20.859375,
+          "abs_value": 20.859375
+        }
+      ],
+      "focus_delta_l2": 46.02507781982422,
+      "focus_delta_mean_abs": 0.6360955834388733,
+      "focus_cosine_to_previous": 0.9826003313064575,
+      "focus_delta_top_dims": [
+        {
+          "dim": 956,
+          "value": -20.28125,
+          "abs_value": 20.28125
+        },
+        {
+          "dim": 1614,
+          "value": 11.1875,
+          "abs_value": 11.1875
+        },
+        {
+          "dim": 575,
+          "value": -10.4375,
+          "abs_value": 10.4375
+        },
+        {
+          "dim": 293,
+          "value": -9.96875,
+          "abs_value": 9.96875
+        },
+        {
+          "dim": 862,
+          "value": 7.734375,
+          "abs_value": 7.734375
+        },
+        {
+          "dim": 377,
+          "value": 7.33203125,
+          "abs_value": 7.33203125
+        },
+        {
+          "dim": 778,
+          "value": -6.265625,
+          "abs_value": 6.265625
+        },
+        {
+          "dim": 841,
+          "value": -4.671875,
+          "abs_value": 4.671875
+        }
+      ]
+    },
+    {
+      "layer_index": 24,
+      "kind": "transformer_block_output",
+      "shape": [
+        95,
+        2048
+      ],
+      "token_norm_mean": 66.98035430908203,
+      "token_norm_std": 5.493129253387451,
+      "token_norm_max": 76.47591400146484,
+      "focus_token_norm": 54.16032409667969,
+      "focus_token_mean": 0.03101976215839386,
+      "focus_token_std": 1.1966753005981445,
+      "focus_token_max_abs": 18.84375,
+      "focus_token_top_dims": [
+        {
+          "dim": 862,
+          "value": 18.84375,
+          "abs_value": 18.84375
+        },
+        {
+          "dim": 1263,
+          "value": 11.8671875,
+          "abs_value": 11.8671875
+        },
+        {
+          "dim": 778,
+          "value": -8.1953125,
+          "abs_value": 8.1953125
+        },
+        {
+          "dim": 263,
+          "value": 8.15625,
+          "abs_value": 8.15625
+        },
+        {
+          "dim": 1817,
+          "value": -6.7109375,
+          "abs_value": 6.7109375
+        },
+        {
+          "dim": 167,
+          "value": -5.00390625,
+          "abs_value": 5.00390625
+        },
+        {
+          "dim": 329,
+          "value": 4.71875,
+          "abs_value": 4.71875
+        },
+        {
+          "dim": 250,
+          "value": 4.359375,
+          "abs_value": 4.359375
+        }
+      ],
+      "focus_delta_l2": 184.92160034179688,
+      "focus_delta_mean_abs": 2.049236536026001,
+      "focus_cosine_to_previous": 0.7228398323059082,
+      "focus_delta_top_dims": [
+        {
+          "dim": 575,
+          "value": 78.21435546875,
+          "abs_value": 78.21435546875
+        },
+        {
+          "dim": 1614,
+          "value": -76.9765625,
+          "abs_value": 76.9765625
+        },
+        {
+          "dim": 293,
+          "value": 59.21484375,
+          "abs_value": 59.21484375
+        },
+        {
+          "dim": 956,
+          "value": 58.57958984375,
+          "abs_value": 58.57958984375
+        },
+        {
+          "dim": 1129,
+          "value": 53.20947265625,
+          "abs_value": 53.20947265625
+        },
+        {
+          "dim": 1263,
+          "value": -16.3359375,
+          "abs_value": 16.3359375
+        },
+        {
+          "dim": 329,
+          "value": -12.796875,
+          "abs_value": 12.796875
+        },
+        {
+          "dim": 263,
+          "value": -12.703125,
+          "abs_value": 12.703125
+        }
+      ]
+    }
+  ]
+}
